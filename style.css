@@ -106,7 +106,7 @@ section {
   margin: 0 auto;
 }
 
-/* ── HERO ── */
+/* Hero */
 #hero {
   min-height: 100vh;
   display: flex;
@@ -288,7 +288,7 @@ h1 em {
   color: var(--accent);
 }
 
-/* ── SECTION HEADER ── */
+/* Section Header */
 .sec-header {
   margin-bottom: 3.5rem;
 }
@@ -320,7 +320,7 @@ h2 {
   line-height: 1.1;
 }
 
-/* ── ABOUT ── */
+/* About */
 #about {
   background: var(--off);
   border-radius: var(--radius-lg);
@@ -390,7 +390,7 @@ h2 {
   font-size: 0.95rem;
 }
 
-/* ── PROJECTS ── */
+/* Projects */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -558,7 +558,7 @@ h2 {
   font-weight: 500;
 }
 
-/* ── SKILLS ── */
+/* Skills */
 .skills-section {
   background: var(--off);
   border-radius: var(--radius-lg);
@@ -614,7 +614,7 @@ h2 {
   margin-right: 0.5rem;
 }
 
-/* ── EXPERIENCE ── */
+/* Experience */
 .exp-list {
   display: flex;
   flex-direction: column;
@@ -672,7 +672,7 @@ h2 {
   font-weight: 700;
 }
 
-/* ── AWARDS ── */
+/* Awards */
 .awards-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -721,7 +721,7 @@ h2 {
   font-weight: 500;
 }
 
-/* ── CONTACT ── */
+/* Contact */
 #contact {
   text-align: center;
   padding: 6rem 4rem;
@@ -781,7 +781,7 @@ h2 {
   border-color: var(--accent);
 }
 
-/* ── FOOTER ── */
+/* Footer */
 footer {
   border-top: 1px solid var(--rule);
   padding: 2rem 4rem;
@@ -792,7 +792,7 @@ footer {
   color: var(--mid);
 }
 
-/* ── FADE IN ── */
+/* Fade-in */
 .fade-up {
   opacity: 0;
   transform: translateY(24px);
@@ -804,7 +804,7 @@ footer {
   transform: translateY(0);
 }
 
-/* ── RESPONSIVE ── */
+/* Responsive Web */
 @media (max-width: 900px) {
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .awards-grid { grid-template-columns: repeat(2, 1fr); }
